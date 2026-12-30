@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-30T12:46:00Z",
+          "localizedDescription": "Build 1.0.20 — live multi-source internet & Telegram/PubMed/news web search, full ChatGPT single-pill composer, ChatGPT breathing circle + opacity streaming, 17pt SF Pro typography, zero-jump new-line wrapping, zero-flash persistent chat scroll & auto-pull to new messages, GPU-light radial bokeh garland, and sleek geometric A-ribbon icon.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.20/app.ipa",
+          "size": 2740498,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.18",
           "buildVersion": "18",
           "date": "2026-12-30T12:23:00Z",
