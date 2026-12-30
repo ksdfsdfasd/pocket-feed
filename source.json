@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-30T13:06:00Z",
+          "localizedDescription": "Build 1.0.22 — iOS Share Extension for instant summaries inside Telegram/Safari/Photos, safe Back Tap Shortcuts (Open Chat / From Clipboard / optional Triple-Tap Camera), and automatic smart 48h/6MB old photo cleanup preserving all text.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.22/app.ipa",
+          "size": 2847007,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.21",
           "buildVersion": "21",
           "date": "2026-12-30T12:58:00Z",
