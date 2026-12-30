@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.24",
+          "buildVersion": "24",
+          "date": "2026-12-30T13:33:00Z",
+          "localizedDescription": "Build 1.0.24 — non-intrusive oral presentation sheet with stress accents & spoken formula transcriptions (Brief / Board modes) accessible via one subtle action icon.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.24/app.ipa",
+          "size": 3059347,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.23",
           "buildVersion": "23",
           "date": "2026-12-30T13:24:00Z",
