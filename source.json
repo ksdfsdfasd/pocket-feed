@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-30T12:07:00Z",
+          "localizedDescription": "Build 1.0.16 — sleek minimalist dark typographic icon with ruby star accent, event-driven ChatGPT-style composer focus shimmer and spring feedback (zero idle battery drain), and instant cache-busted OTA feed updates.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.16/app.ipa",
+          "size": 2296077,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.15",
           "buildVersion": "15",
           "date": "2026-12-30T12:01:00Z",
