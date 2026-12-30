@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.17",
+          "buildVersion": "17",
+          "date": "2026-12-30T12:14:00Z",
+          "localizedDescription": "Build 1.0.17 — soft pastel blush-pink minimal dark icon, event-driven ChatGPT composer shimmer and spring feedback, eye-comfort dark charcoal UI, 60fps merged scrolling, and cache-busted OTA feed.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.17/app.ipa",
+          "size": 2804674,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.16",
           "buildVersion": "16",
           "date": "2026-12-30T12:07:00Z",
