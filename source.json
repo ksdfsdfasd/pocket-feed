@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.28",
+          "buildVersion": "28",
+          "date": "2026-12-30T14:12:00Z",
+          "localizedDescription": "Build 1.0.28 — Chrome/Google/Yandex/Bing/Wiki deep live web search with typo autocorrect, restored low reasoning & calibrated temperature, plus native word selection and edit-and-resend on user messages.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.28/app.ipa",
+          "size": 4164531,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.27",
           "buildVersion": "27",
           "date": "2026-12-30T13:54:00Z",
