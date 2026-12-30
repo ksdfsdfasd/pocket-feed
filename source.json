@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.33",
+          "buildVersion": "33",
+          "date": "2026-12-30T15:43:33Z",
+          "localizedDescription": "Build 1.0.33 — full-strength assistant instructions restored without truncation or scripted disclaimers, combining evidence-based analysis, school formatting, and web-grounded accuracy.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.33/app.ipa",
+          "size": 4180277,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.32",
           "buildVersion": "32",
           "date": "2026-12-30T15:38:00Z",
