@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.39",
+          "buildVersion": "39",
+          "date": "2026-12-30T20:05:07Z",
+          "localizedDescription": "Build 1.0.39 — fresh velvety sakura-pink three-fold swirl emblem & app icon paired with unified soft pastel blush cards, subtle halo lighting, and refined glass borders.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.39/app.ipa",
+          "size": 2563239,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.38",
           "buildVersion": "38",
           "date": "2026-12-30T19:52:08Z",
