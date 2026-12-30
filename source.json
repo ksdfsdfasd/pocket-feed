@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.18",
+          "buildVersion": "18",
+          "date": "2026-12-30T12:23:00Z",
+          "localizedDescription": "Build 1.0.18 — clearly visible translucent holiday garland, sleek ChatGPT single-pill composer without ScrollView jitter, calm animations, clean typographic highlights without vertical bars plus blush Answer pill, persistent per-chat scroll position, and upgraded blush-tinted Control Center widgets.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.18/app.ipa",
+          "size": 2815344,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.17",
           "buildVersion": "17",
           "date": "2026-12-30T12:14:00Z",
