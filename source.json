@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.15",
+          "buildVersion": "15",
+          "date": "2026-12-30T12:01:00Z",
+          "localizedDescription": "Build 1.0.15 — eye-comfort dark charcoal & soft white typography, unified 60fps merged text view + LazyVStack scrolling, full-bleed transparent floating Liquid Glass composer & floating fairy-light header, instant sidebar button, long-press Explain menu action, and redesigned sleek dark geometric icon.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.15/app.ipa",
+          "size": 2693582,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.14",
           "buildVersion": "14",
           "date": "2026-12-30T11:52:00Z",
