@@ -4,34 +4,34 @@
   "description": "Direct OTA updates",
   "iconURL": "https://raw.githubusercontent.com/ksdfsdfasd/pocket-feed/main/icon.png",
   "website": "https://github.com/ksdfsdfasd/pocket-feed",
-  "tintColor": "#9ED0FF",
+  "tintColor": "#E63D4C",
   "apps": [
     {
       "name": "Pocket",
       "bundleIdentifier": "com.aiko.app",
       "developerName": "Personal",
       "subtitle": "Minimal client",
-      "localizedDescription": "Clean winter-night client with borderless math/physics, Russian syntax underlines, MP3 metadata stripper, PPTX/PDF/HTML presentations, and direct Feather updates.",
+      "localizedDescription": "Pure black-white-red New Year UI, native word selection, ADHD-friendly spacing, MP3 tag stripper, PPTX/PDF/HTML presentations, Russian syntax underlines.",
       "iconURL": "https://raw.githubusercontent.com/ksdfsdfasd/pocket-feed/main/icon.png",
-      "tintColor": "#9ED0FF",
+      "tintColor": "#E63D4C",
       "category": "productivity",
       "versions": [
+        {
+          "version": "1.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-30T11:28:00Z",
+          "localizedDescription": "Build 1.0.13 — pure black-white-red ChatGPT UI with festive garland & Santa hat, fixed top blank space, native word-by-word selection, ADHD-friendly spacing, larger text, clean Sidebar & Settings, full readable notification preview, plain Russian prompt v8.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.13/app.ipa",
+          "size": 2743291,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.12",
           "buildVersion": "12",
           "date": "2026-12-30T11:12:00Z",
-          "localizedDescription": "Build 1.0.12 — winter-night borderless UI, fixed backslash & Ответ, crisp Russian syntax dash-dot, bigger text, clean icons, on-device MP3 tag stripper, PPTX/PDF/HTML builder with auto cleanup.",
+          "localizedDescription": "Build 1.0.12",
           "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.12/app.ipa",
           "size": 2687413,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.11",
-          "buildVersion": "11",
-          "date": "2026-12-30T10:58:00Z",
-          "localizedDescription": "Build 1.0.11",
-          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.11/app.ipa",
-          "size": 2664609,
           "minOSVersion": "18.0"
         }
       ],
