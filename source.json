@@ -11,16 +11,25 @@
       "bundleIdentifier": "com.aiko.app",
       "developerName": "Personal",
       "subtitle": "Minimal client",
-      "localizedDescription": "Minimal AI client with Liquid Glass, Control Center widgets, study modes, math/table rendering, and live weather.",
+      "localizedDescription": "Minimal client with Liquid Glass, Control Center widgets, auto study formatting, math/table rendering, and live weather.",
       "iconURL": "https://raw.githubusercontent.com/ksdfsdfasd/pocket-feed/main/icon.png",
       "tintColor": "#F073A6",
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-30T10:20:00Z",
+          "localizedDescription": "Build 1.0.8 — preconfigured endpoint, auto-mode prompt, clean minimal top bar, wider composer, dynamic glowing greetings with Santa hat, crystalline snowflakes, bigger text.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.8/app.ipa",
+          "size": 2631163,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "7",
           "date": "2026-12-30T10:05:00Z",
-          "localizedDescription": "Build 1.0.7 — fixed SSE truncation, minimal pure-black UI, transparent mascot, updated prompt, smooth animations.",
+          "localizedDescription": "Build 1.0.7",
           "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.7/app.ipa",
           "size": 2705354,
           "minOSVersion": "18.0"
