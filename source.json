@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.27",
+          "buildVersion": "27",
+          "date": "2026-12-30T13:54:00Z",
+          "localizedDescription": "Build 1.0.27 — ChatGPT-style refractive iOS 26 Liquid Glass composer blurring scrolled text underneath without thermal load, instant auto-keyboard + emblem hero without clutter tiles, blush marker highlights (#1), and numbered multi-photo series with tap-reorder (#4).",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.27/app.ipa",
+          "size": 4121453,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.26",
           "buildVersion": "26",
           "date": "2026-12-30T13:44:00Z",
