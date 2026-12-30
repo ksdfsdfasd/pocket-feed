@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "1.0.36",
+          "buildVersion": "36",
+          "date": "2026-12-30T16:32:41Z",
+          "localizedDescription": "Build 1.0.36 — much faster streaming replies, narrower floating glass composer pill, crisper balanced typography, zero bottom spacing gap, and inline syntax & textbook formula rendering fixes.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.36/app.ipa",
+          "size": 2299514,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.35",
           "buildVersion": "35",
           "date": "2026-12-30T16:07:45Z",
