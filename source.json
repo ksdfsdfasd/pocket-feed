@@ -4,18 +4,27 @@
   "description": "Direct OTA updates",
   "iconURL": "https://raw.githubusercontent.com/ksdfsdfasd/pocket-feed/main/icon.png",
   "website": "https://github.com/ksdfsdfasd/pocket-feed",
-  "tintColor": "#E63D4C",
+  "tintColor": "#F5C2D4",
   "apps": [
     {
       "name": "Pocket",
       "bundleIdentifier": "com.aiko.app",
       "developerName": "Personal",
       "subtitle": "Minimal client",
-      "localizedDescription": "Pure black-white-red New Year UI, native word selection, ADHD-friendly spacing, MP3 tag stripper, PPTX/PDF/HTML presentations, Russian syntax underlines.",
+      "localizedDescription": "Pure obsidian-blush minimal UI, native word selection, ADHD-friendly spacing, MP3 tag stripper, PPTX/PPT/KEY/PDF presentations, Russian syntax underlines.",
       "iconURL": "https://raw.githubusercontent.com/ksdfsdfasd/pocket-feed/main/icon.png",
-      "tintColor": "#E63D4C",
+      "tintColor": "#F5C2D4",
       "category": "productivity",
       "versions": [
+        {
+          "version": "1.0.23",
+          "buildVersion": "23",
+          "date": "2026-12-30T13:24:00Z",
+          "localizedDescription": "Build 1.0.23 — flagship emblem icon, roomy ChatGPT-style composer & typography, pastel blush accents, reliable send & aspect-preserved photo bubbles, edge-swipe sidebar, scroll-to-bottom button, slide carousel preview, full PPTX/PPT/PDF/KEY import & Share support, upgraded Control Center widgets & Back Tap.",
+          "downloadURL": "https://github.com/ksdfsdfasd/pocket-feed/releases/download/v1.0.23/app.ipa",
+          "size": 3012736,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.22",
           "buildVersion": "22",
